@@ -1,0 +1,1 @@
+Parses JSONL records converted from OFX bank statements inside a git hook and plots a minimal ASCII cashflow chart that respects NO_COLOR.
